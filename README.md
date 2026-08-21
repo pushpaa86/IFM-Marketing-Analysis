@@ -4,17 +4,15 @@ Marketing analysis project using **Python and Jupyter Notebook** to evaluate mar
 
 The analysis focuses on **ROI, ROAS, CPA, Revenue, Conversions, and Marketing Spend** to identify high-performing channels, important trends, and opportunities for better budget allocation.
 
-# 📊 Dashboard & Visualizations
+## 📊 Dashboard & Visualizations
 
-## ROAS by Marketing Channel
-
-![ROAS by Marketing Channel](ROAS_by_Marketing_Channel.png)
+### ROAS by Marketing Channel
 
 This visualization compares Return on Ad Spend (ROAS) across the marketing channels.
 
 **Key insight:** Email achieved the highest ROAS at **9.43**, making it the most efficient marketing channel in the dataset.
 
----
+![ROAS by Marketing Channel](ROAS_by_Marketing_Channel.png)
 
 ## 📁 Project File
 
